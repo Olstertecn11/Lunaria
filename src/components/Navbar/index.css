@@ -1,0 +1,13 @@
+.navbar {
+  height: 10vh;
+  with: 100%;
+  background: white;
+  padding-top: 1rem;
+}
+
+.title {
+  font-size: 2vw;
+  font-weight: bold;
+  color: #F3698A;
+  margin-left: 2rem;
+}
